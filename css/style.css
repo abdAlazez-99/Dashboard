@@ -51,6 +51,7 @@
 aside {
   min-height: 100vh;
   transition-property: left;
+  box-shadow: -1px 0px 6px var(--c-light);
 }
 
 .a-nav li {
