@@ -212,10 +212,9 @@ header .burger {
     }
   }
 }
-
 .flouid article .tasks .task {
   border-bottom: 1px solid #000;
-  
+
   input {
     -webkit-appearance: none;
     -moz-appearance: none;
@@ -230,3 +229,9 @@ header .burger {
   }
 }
 /* end flouid */
+/* footer */
+@media (width< 767px) {
+  footer {
+    flex-direction: column;
+  }
+}
